@@ -8,8 +8,9 @@ public class SistemaPrincipal {
 		Mouse mouse1 = new Mouse();
 		Mouse mouse2 = new Mouse();
 		mouse1.mexerCursor(1, "USB",420, 640, 0, 0);
-		mouse2.mexerCursor(2, "",200, 320, 100, 20);
+		mouse2.mexerCursor(2, null,200, 320, 100, 20);
 		 } 
 	}
+
 
 
